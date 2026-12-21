@@ -1,37 +1,50 @@
-# Smart Student Academic Planner
+# Smart Academic Planner
 
-A web-based planner that helps college students manage assignments, exams, deadlines and study time in one place. Built with plain HTML, CSS and JavaScript. Data is saved in the browser with LocalStorage, so no server or account is needed.
+A web app that helps students organise assignments, exams, projects and revision, and decide what to study next. Built with plain HTML, CSS and JavaScript.
 
 ## Features
-- Dashboard with total, completed, pending and overdue tasks, overall progress and upcoming deadlines
-- Tasks: add, edit, delete, complete, set subject, deadline and priority, filter by status, priority and subject
-- Subjects: add, rename, delete, and see progress for each
-- Monthly calendar showing deadlines, with today highlighted
-- Progress charts (completed vs pending, progress by subject)
-- Study timer: 25 minute focus, 5 minute break, start, pause, reset
 
-## Run it
-1. Download or clone this folder.
-2. Open `index.html` in your browser, or right-click it in VS Code and choose "Open with Live Server" if you have that extension.
+- Add work with a title, subject, type, due date, hours needed and priority
+- Suggests the next task to study (earliest due date, then highest priority)
+- Estimates how many hours to study today
+- Shows the number of pending items due on each of the next 7 days
+- Tracks progress by hours completed
+- Filters tasks by Pending, Done or All
+- Marks overdue tasks
+- Saves tasks in the browser using `localStorage`
 
 ## Project structure
-| File | Purpose |
-|------|---------|
-| `index.html` | Page structure |
-| `style.css` | Design (colours are variables at the top) |
-| `script.js` | All behaviour and LocalStorage |
-
-## Screenshots
-Add your own screenshots to a `screenshots/` folder, then reference them here:
 
 ```
-![Dashboard](screenshots/dashboard.png)
-![Tasks](screenshots/tasks.png)
-![Calendar](screenshots/calendar.png)
+planner/
+├── index.html   # Page layout
+├── style.css    # Styling
+├── script.js    # App logic
+└── README.md
 ```
 
-## Tech
-HTML5, CSS3, vanilla JavaScript, LocalStorage. No frameworks or backend.
+## How to run
 
-## Ideas for later
-Task notes, dark/light toggle, export data as a file, exam countdowns.
+1. Download or clone the project.
+2. Open `index.html` in any modern browser.
+
+No installation or server is needed.
+
+## How to use
+
+1. Fill in the **Add work** form and click **Add to plan**.
+2. Check the **Study next** box for today's suggestion.
+3. Tick a task when you finish it, or click **Delete** to remove it.
+
+## Limitations
+
+- Tasks stay in one browser on one device.
+- There is no login, sync or reminder notification.
+- Existing tasks cannot be edited; delete and add them again.
+
+## Future improvements Plan
+
+- Edit tasks
+- Deadline reminders
+- Study timer
+- Export and import of tasks
